@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeri Foto</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="slider">
+        <img id="slideImage" src="images/foto1.jpg" alt="Gallery">
+    </div>
+
+    <div class="controls">
+        <button onclick="prevSlide()">⬅ Sebelumnya</button>
+        <button onclick="nextSlide()">Berikutnya ➡</button>
+
+        <a id="downloadBtn"
+           class="download"
+           href="images/foto1.jpg"
+           download>
+           ⬇ Download
+        </a>
+    </div>
+
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
